@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivo Visual: La Caída del Muro de Berlín</title>
+    <style>
+        :root {
+            --gris-muro: #4a4a4a;
+            --acento: #d9534f;
+            --fondo: #f0f0f0;
+            --blanco: #ffffff;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--fondo);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0;
+            border-bottom: 4px solid var(--gris-muro);
+            margin-bottom: 30px;
+            background: var(--blanco);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Galería */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .foto-item {
+            background: var(--blanco);
+            padding: 15px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            transition: transform 0.3s ease;
+        }
+
+            .foto-item:hover {
+                transform: scale(1.02);
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+
+            .foto-item img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 2px;
+            }
+
+        .metadatos {
+            font-size: 0.85rem;
+            color: #555;
+            margin-top: 10px;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+        }
+
+        /* Sección de Cronología */
+        .timeline {
+            background: var(--blanco);
+            padding: 30px;
+            margin: 40px 0;
+            border-left: 5px solid var(--acento);
+        }
+
+            .timeline h2 {
+                margin-top: 0;
+                color: var(--gris-muro);
+            }
+
+        /* NUEVA SECCIÓN: Análisis de Datos */
+        .datos-analisis {
+            background: var(--blanco);
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+            .datos-analisis h2 {
+                color: var(--gris-muro);
+                border-bottom: 2px solid #eee;
+                padding-bottom: 10px;
+            }
+
+        .tabla-datos {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+            .tabla-datos th, .tabla-datos td {
+                text-align: left;
+                padding: 15px;
+                border-bottom: 1px solid #eee;
+            }
+
+            .tabla-datos th {
+                background-color: #f9f9f9;
+                color: var(--gris-muro);
+                text-transform: uppercase;
+                font-size: 0.85rem;
+            }
+
+            .tabla-datos td.numero {
+                font-weight: bold;
+                color: var(--acento);
+                font-size: 1.1rem;
+                width: 30%;
+            }
+
+        /* Enlaces y Footer */
+        .recursos {
+            background: #333;
+            color: white;
+            padding: 30px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+
+            .recursos a {
+                color: #ffcc00;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>EL FIN DE LA FRONTERA</h1>
+        <p><em>Archivo fotográfico y documental sobre la caída del Muro de Berlín</em></p>
+    </header>
+
+    <main>
+        <section class="galeria">
+            <article class="foto-item">
+                <img src="imgmuro-1.jpg" alt="Construcción del Muro 1961">
+                <div class="metadatos"><strong>01. El Cierre:</strong> Agost de 1961. Comienzo de la construcción con alambre de espino.</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-2.jpg" alt="Kennedy en Berlín 1963">
+                <div class="metadatos"><strong>02. Ich bin ein Berliner:</strong> Discurso de J.F. Kennedy, junio de 1963.</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-3.jpg" alt="Puerta de Brandeburgo">
+                <div class="metadatos"><strong>03. La Puerta Abierta:</strong> Berlín, 9 de noviembre de 1989.</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-4.jpg" alt="Mauerspechte">
+                <div class="metadatos"><strong>04. Mauerspechte:</strong> Ciudadanos picando el muro para llevarse un recuerdo.</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-5.jpeg" alt="Checkpoint Charlie">
+                <div class="metadatos"><strong>05. Checkpoint Charlie:</strong> El desmantelamiento de la caseta de control, 1990.</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-6.jpg" alt="Besos en el muro">
+                <div class="metadatos"><strong>06. El Beso:</strong> Graffiti icónico en la East Side Gallery (Dmitri Vrubel).</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-7.jpg" alt="Reunificación">
+                <div class="metadatos"><strong>07. El reencuentro:</strong> Familias cruzando Bornholmer Straße.</div>
+            </article>
+            <article class="foto-item">
+                <img src="imgmuro-8.jpg" alt="East Side Gallery Art">
+                <div class="metadatos"><strong>08. El Muro como Lienzo:</strong> Artistas transformando la opresión en arte, 1990.</div>
+            </article>
+        </section>
+
+        <section class="timeline">
+            <h2>Hitos del Muro</h2>
+            <ul>
+                <li><strong>13 de agosto de 1961:</strong> Inicia la construcción del "Muro de Protección Antifascista".</li>
+                <li><strong>26 de junio de 1963:</strong> Discurso histórico de J.F. Kennedy en Berlín Occidental.</li>
+                <li><strong>9 de noviembre de 1989:</strong> Apertura inesperada de los pasos fronterizos.</li>
+                <li><strong>3 de octubre de 1990:</strong> Reunificación formal de Alemania.</li>
+            </ul>
+        </section>
+
+        <section class="datos-analisis">
+            <h2>El Muro en Números: La Escala del Control</h2>
+            <p>Datos cuantitativos sobre la infraestructura de la frontera interalemana en Berlín (hacia 1989):</p>
+            <table class="tabla-datos">
+                <thead>
+                    <tr>
+                        <th>Categoría</th>
+                        <th>Dato</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Longitud total de la frontera en Berlín</td>
+                        <td class="numero">155 km</td>
+                    </tr>
+                    <tr>
+                        <td>Muro de hormigón (frontera con Berlín Oeste)</td>
+                        <td class="numero">111.9 km</td>
+                    </tr>
+                    <tr>
+                        <td>Torres de vigilancia</td>
+                        <td class="numero">302</td>
+                    </tr>
+                    <tr>
+                        <td>Búnkeres</td>
+                        <td class="numero">20</td>
+                    </tr>
+                    <tr>
+                        <td>Franja de la muerte (con vallas de contacto y alarmas)</td>
+                        <td class="numero">~127.5 km</td>
+                    </tr>
+                    <tr>
+                        <td>Intentos de fuga exitosos (aprox. 1961-1989)</td>
+                        <td class="numero">+5,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="recursos">
+            <h2>Repositorios de Consulta</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li>→ <a href="https://www.berliner-mauer-gedenkstaette.de/es/" target="_blank">Fundación del Muro de Berlín</a></li>
+                <li>→ <a href="https://www.bundesarchiv.de/" target="_blank">Archivo Federal Alemán (Bundesarchiv)</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de Humanidades Digitales | Ximena Mondragón, 2026</p>
+    </footer>
+
+</body>
+</html>
